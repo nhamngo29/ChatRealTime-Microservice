@@ -1,0 +1,19 @@
+<Solution>
+  <Folder Name="/AuthService/">
+    <Project Path="AuthService/AuthService.API/AuthService.API.csproj" />
+    <Project Path="AuthService/AuthService.Application/AuthService.Application.csproj" Id="1028580c-75d9-4be5-8fb2-8d404f2c23be" />
+    <Project Path="AuthService/AuthService.Domain/AuthService.Domain.csproj" />
+    <Project Path="AuthService/AuthService.Infrastructure/AuthService.Infrastructure.csproj" Id="b0fbcc28-7659-4bef-a62f-aa157dac7228" />
+  </Folder>
+  <Folder Name="/Gateway/">
+    <Project Path="Gateway/Gateway.API/Gateway.API.csproj" Id="66c6603f-5717-442f-8a8a-3d6fb008338d" />
+  </Folder>
+  <Folder Name="/MessageService/">
+    <Project Path="MessageService.Persistence.Infrastructure/MessageService.Persistence.Infrastructure.csproj" Id="54892bfc-9047-4000-938e-036ad11ad6ff" />
+    <Project Path="MessageService/MessageService.Contracts/MessageService.Contracts.csproj" />
+    <Project Path="MessageService/MessageService.IngressService.Hub/MessageService.IngressService.Hub/MessageService.Ingress.Hub.csproj" Id="f9ff7f1b-d9e7-4945-bf85-2cdee801073e" />
+    <Project Path="MessageService/MessageService.Persistence.API/MessageService.Persistence.API.csproj" Id="53b4183e-6e7b-4f5c-ae49-28ede9db5712" />
+    <Project Path="MessageService/MessageService.Persistence.Application/MessageService.Persistence.Application.csproj" Id="6b2dc0f2-257b-4071-89b0-850fa0677a70" />
+    <Project Path="MessageService/MessageService.Persistence.Domain/MessageService.Persistence.Domain.csproj" Id="d0116f3d-608b-45c9-a197-c300c0dce031" />
+  </Folder>
+</Solution>
